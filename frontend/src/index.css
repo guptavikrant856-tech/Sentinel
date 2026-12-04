@@ -1,0 +1,28 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: light; }
+  body { @apply bg-paper font-sans text-base text-ink antialiased; }
+  h1, h2, h3 { @apply font-semibold tracking-tight; }
+  :focus-visible { outline: 2px solid #1B5EBF; outline-offset: 2px; }
+  ::selection { background: #CFE0F7; }
+}
+
+@layer components {
+  .tbl { @apply w-full border-collapse text-sm; }
+  .tbl th { @apply sticky top-0 border-b border-line bg-sunken px-3 py-2 text-left text-xs font-medium text-muted whitespace-nowrap; }
+  .tbl td { @apply border-b border-line px-3 py-2 align-middle; }
+  .tbl tbody tr { @apply transition-colors; }
+  .tbl tbody tr.row-click { @apply cursor-pointer hover:bg-brand-soft/60; }
+  .mono { @apply font-mono text-[12.5px]; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

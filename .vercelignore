@@ -1,0 +1,6 @@
+backend/tests
+backend/models
+backend/*.db
+frontend/node_modules
+**/__pycache__
+.pytest_cache
